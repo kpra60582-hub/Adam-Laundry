@@ -805,6 +805,10 @@
 input:focus,select:focus,textarea:focus{border-color:#d40cb4!important;box-shadow:0 0 0 3px rgba(246,16,210,.16)!important}
 #svcSheet .group{background:#4a1f4f}
 </style>
+<link rel="manifest" href="manifest.json">
+<script>
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+</script>
 </head>
 <body>
 
