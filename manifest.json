@@ -1,12 +1,12 @@
 {
- "id": "/",
- "name": "Adam Laundry",
- "short_name": "Adam",
- "start_url": "/",
- "scope": "/",
+ "id": "/Rapimex/",
+ "name": "RapiMax Laundry",
+ "short_name": "RapiMax",
+ "start_url": "./",
+ "scope": "./",
  "display": "standalone",
  "background_color": "#ffffff",
- "theme_color": "#00affe",
+ "theme_color": "#172e5c",
  "icons": [
   {
    "src": "icon-192.png",
